@@ -1,37 +1,50 @@
+# Courtney Campbell – GIS Portfolio
 
-# GIST 604B Assignment 1: GitHub Repository Management
+## About
 
-**Student:** Courtney Campbell  
-Course: GIST 604B - Open Source GIS  
-Module 1: Open Source Infrastructure & Workflows  
-Assignment 1: GitHub Repository Management  
-University of Arizona  
+I am a graduate student in Geographic Information Systems Technology at the University of Arizona with a background in anthropology, archaeology, and geospatial analysis. My work focuses on spatial analysis, remote sensing, cartography, environmental applications, and interactive web mapping. I am particularly interested in applying geospatial technologies to natural hazards, community vulnerability, and cultural resource management.
 
-## Learning Goals
-In this assignment, I'm learning:
-- GitHub repository management and organization
-- Professional documentation with Markdown
-- Writing and running Python scripts
-- Using GitHub Codespaces as a cloud development environment
-- Practicing the Git workflow (stage → commit → push)
-- Understanding how open source projects use Issues for collaboration
+## Projects
 
-## Repository Purpose
-This repository demonstrates GitHub skills including:
-- Creating and organizing a professional project structure
-- Writing clear technical documentation
-- Executing Python code in GitHub Codespaces
-- Using Git for version control
-- Creating labeled Issues to model collaborative workflows
+Links to course projects will be added as part of this assignment.
 
-## Repository Structure
-- `docs/` - documentation
-- `scripts/` - Python scripts
+## Skills
 
-## Usage
-To run the hello script:
+### GIS and Spatial Analysis
+- ArcGIS Pro
+- ArcGIS Online
+- QGIS
+- Spatial analysis and modeling
+- Remote sensing
+- Cartography and data visualization
+- Hydrological analysis
 
-```bash
-python scripts/hello.py
-```
-  
+### Programming and Databases
+- Python
+- R
+- SQL
+- PostgreSQL and PostGIS
+- Pandas and GeoPandas
+
+### Web GIS and Development
+- HTML, CSS, and JavaScript
+- Leaflet
+- ArcGIS Experience Builder
+- ArcGIS StoryMaps
+- ArcGIS Dashboards
+- Git and GitHub
+- Visual Studio Code
+
+## Education
+
+- Master of Science in Geographic Information Systems Technology – University of Arizona (in progress)
+- Bachelor of Arts in Anthropology, Archaeology Focus – University of Hawaiʻi at Mānoa
+
+## Professional Interests
+
+- Environmental GIS
+- Natural hazard assessment
+- Community vulnerability
+- Archaeological GIS
+- Interactive web mapping
+- Geospatial data science
